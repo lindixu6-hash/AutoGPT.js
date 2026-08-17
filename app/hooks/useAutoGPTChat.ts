@@ -84,7 +84,7 @@ export function useAutoGPTChat(
             args = assistantReply.functionCall?.arguments ?? {};
             rawParsedResponse = {
               command: {
-                name: assistantReply.functionCall?.name!,
+                name: commandName,
                 args: assistantReply.functionCall?.arguments || {}
               },
               thoughts: {
